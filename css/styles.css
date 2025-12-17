@@ -1,0 +1,166 @@
+﻿/* Body general */ 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background-color: #f6f7f9;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* Layout general */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+header h1 {
+    margin-bottom: 0.25rem;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.footer {
+    text-align: center;
+    color: #777;
+    margin-top: 2rem;
+}
+
+/* Controles (buscador + filtro) */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-end;
+    margin-bottom: 1.5rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+label {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+input,
+select {
+    padding: 0.5rem 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+    input:focus,
+    select:focus {
+        outline: none;
+        border-color: #3b82f6;
+    }
+
+/* Resumen */
+.summary {
+    margin-left: auto;
+    text-align: right;
+    font-size: 0.9rem;
+}
+
+    .summary strong {
+        display: block;
+        font-size: 1rem;
+        margin-top: 0.25rem;
+    }
+
+/* Tabla*/
+.table-wrap {
+    background-color: #fff;
+    border-radius: 6px;
+    overflow-x: auto;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    .table thead {
+        background-color: #f0f2f5;
+    }
+
+    .table th,
+    .table td {
+        padding: 0.75rem;
+        text-align: left;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    .table th {
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    .table td.num {
+        text-align: right;
+    }
+
+/* Estados*/
+.estado {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+    .estado.activo {
+        background-color: #dcfce7;
+        color: #166534;
+    }
+
+    .estado.inactivo {
+        background-color: #fee2e2;
+        color: #7f1d1d;
+    }
+
+/* Sin resultados*/
+.empty {
+    padding: 1rem;
+    text-align: center;
+    color: #666;
+}
+
+/* Accesibilidad */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+/* Responsive*/
+@media (max-width: 600px) {
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .summary {
+        margin-left: 0;
+        text-align: left;
+    }
+}

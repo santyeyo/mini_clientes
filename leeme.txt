@@ -1,0 +1,13 @@
+# Mini Clientes Dashboard
+
+Pequeña aplicación web en Vanilla JS que muestra una lista de clientes y permite:
+
+- Buscar por nombre o empresa en tiempo real
+- Filtrar por estado: todos / activos / inactivos
+- Mostrar el total de ventas de los clientes visibles
+
+## Cómo ejecutar
+
+Opción rápida:
+
+- Abrir el archivo "index.html" en el navegador

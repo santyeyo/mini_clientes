@@ -1,0 +1,68 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mini Clientes Dashboard</title>
+
+    <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+    <header class="container">
+        <h1>Mini Clientes Dashboard</h1>
+        <p class="subtitle">Lista de clientes con búsqueda y filtro por estado.</p>
+    </header>
+
+    <main class="container">
+        <section class="controls" aria-label="Filtros de clientes">
+            <div class="field">
+                <label for="buscador">Buscar</label>
+                <input id="buscador"
+                       type="text"
+                       placeholder="Nombre o empresa..."
+                       autocomplete="off" />
+            </div>
+
+            <div class="field">
+                <label for="filtroEstado">Estado</label>
+                <select id="filtroEstado">
+                    <option value="todos">Todos</option>
+                    <option value="activo">Activos</option>
+                    <option value="inactivo">Inactivos</option>
+                </select>
+            </div>
+
+            <div class="summary" aria-live="polite">
+                <span id="contador"></span>
+                <strong id="totalVentas"></strong>
+            </div>
+        </section>
+
+        <section class="table-wrap" aria-label="Tabla de clientes">
+            <table class="table">
+                <caption class="sr-only">Clientes</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Nombre</th>
+                        <th scope="col">Empresa</th>
+                        <th scope="col">Estado</th>
+                        <th scope="col" class="num">Ventas</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaClientes">
+                </tbody>
+            </table>
+
+            <p id="sinResultados" class="empty" hidden>
+                No hay clientes que coincidan con tu búsqueda.
+            </p>
+        </section>
+    </main>
+
+    <script src="./js/app.js" defer></script>
+
+</body>
+</html>
